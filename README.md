@@ -36,7 +36,6 @@ Enfocado en diseñar pipelines de datos reproducibles, modelado relacional/NoSQL
 
 * **[End-to-End E-Commerce Data Pipeline](https://github.com/FranciscoJGo/Ingenieria-Datos-Proyecto_E-commerce):** Pipeline de datos en 5 fases con ingesta batch y streaming, normalización ELT, benchmarking en Parquet, manejo de errores con *Dead Letter Queue* (DLQ) y gobernanza de datos.
 * **[AI Document Chat Assistant (PySide6)](https://github.com/FranciscoJGo/chat-ia-pyside6):** Aplicación de escritorio multiusuario en Python para análisis interactivo de documentos (PDF y Excel) mediante modelos de lenguaje, con autenticación y acciones rápidas.
-* **[Algorithmic Fairness Audit — UCI Adult](https://github.com/FranciscoJGo):** Auditoría empírica de sesgo y equidad algorítmica en Python (`scikit-learn`), contrastando filtros de inclusión con indicadores socioeconómicos reales.
 
 ---
 
